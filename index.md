@@ -1,3 +1,7 @@
 ---
-title: Welcome to my blog!
+Welcome to my blog!
 ---
+
+# Skills
+
+Testing and learing new things here
